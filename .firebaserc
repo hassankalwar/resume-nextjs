@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "staging": "alicv-da47f",
+    "default": "alicv-da47f"
+  },
+  "targets": {},
+  "etags": {}
+}
